@@ -29,6 +29,7 @@
 html { scroll-behavior: smooth; }
 body { background: var(--ink); color: var(--fg); font-family: var(--body); font-size: 17px; line-height: 1.6; margin: 0; }
 img, video { max-width: 100%; display: block; }
+img[width][height] { height: auto; }   /* sizes on the lazy images reserve their space: loading mid-scroll, they pushed "Get Corvo" short of the store buttons */
 a { color: inherit; }
 .wrap { max-width: 1400px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
 .label { font-family: var(--label); font-weight: 800; letter-spacing: .12em; text-transform: uppercase; font-size: .82rem; color: var(--amber); }
@@ -231,7 +232,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   <div class="wrap">
     <p class="dateline">Naples · a Tuesday · in the rain</p>
     <div class="pro-grid">
-      <figure class="panel"><img src="img/story/i1.jpg" alt="Corvo walks Lucia home under an umbrella" loading="lazy"></figure>
+      <figure class="panel"><img width="1536" height="1024" src="img/story/i1.jpg" alt="Corvo walks Lucia home under an umbrella" loading="lazy"></figure>
       <div class="pro-copy">
         <p class="big">Eight years since I walked away from the Malacarne family.</p>
         <p>Eight years of being a father instead of a killer. School runs, scraped knees, a stuffed rabbit called Pippo with one ear hanging by a thread. Lucia never knew what I used to be. That was the whole point.</p>
@@ -243,19 +244,19 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 <section class="night">
   <div class="wrap">
     <div class="triptych">
-      <figure class="panel"><img src="img/story/i2.jpg" alt="Four men drag Lucia into a car" loading="lazy"><figcaption>Four men. One car. No faces.</figcaption></figure>
-      <figure class="panel"><img src="img/story/i3.jpg" alt="Pippo the rabbit left on the wet street" loading="lazy"><figcaption>All they left me was Pippo.</figcaption></figure>
-      <figure class="panel"><img src="img/story/i4.jpg" alt="Corvo holding Pippo in the rain" loading="lazy"><figcaption>They should have killed me.</figcaption></figure>
+      <figure class="panel"><img width="1536" height="1024" src="img/story/i2.jpg" alt="Four men drag Lucia into a car" loading="lazy"><figcaption>Four men. One car. No faces.</figcaption></figure>
+      <figure class="panel"><img width="1536" height="1024" src="img/story/i3.jpg" alt="Pippo the rabbit left on the wet street" loading="lazy"><figcaption>All they left me was Pippo.</figcaption></figure>
+      <figure class="panel"><img width="1536" height="1024" src="img/story/i4.jpg" alt="Corvo holding Pippo in the rain" loading="lazy"><figcaption>They should have killed me.</figcaption></figure>
     </div>
     <div class="don">
-      <figure class="panel wide"><img src="img/story/i5.jpg" alt="Don Vittorio in his study with his mastiff" loading="lazy"></figure>
+      <figure class="panel wide"><img width="1536" height="1024" src="img/story/i5.jpg" alt="Don Vittorio in his study with his mastiff" loading="lazy"></figure>
       <blockquote>
         <p>“Bring me the Crow. The girl is the bait.”</p>
         <cite>Don Vittorio Malacarne, capo dei capi</cite>
       </blockquote>
     </div>
     <div class="coat">
-      <figure class="panel"><img src="img/story/i6.jpg" alt="Corvo opens the trunk with his old coat" loading="lazy"></figure>
+      <figure class="panel"><img width="1536" height="1024" src="img/story/i6.jpg" alt="Corvo opens the trunk with his old coat" loading="lazy"></figure>
       <div>
         <p class="big">The coat still fit.</p>
         <p class="whisper">Hold on, Lucia. Papa is coming.</p>
@@ -272,7 +273,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     </div>
     <ol class="chapters">
       <li class="chapter">
-        <figure class="panel"><img src="img/story/s3a.jpg" alt="Corvo in a Naples alley at night" loading="lazy"></figure>
+        <figure class="panel"><img width="1536" height="1024" src="img/story/s3a.jpg" alt="Corvo in a Naples alley at night" loading="lazy"></figure>
         <div class="ch-copy">
           <span class="num">Naples</span>
           <h3>Every man who touched her.</h3>
@@ -280,7 +281,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         </div>
       </li>
       <li class="chapter">
-        <figure class="panel"><img src="img/story/s4a.jpg" alt="Corvo and a mastiff on a station platform" loading="lazy"></figure>
+        <figure class="panel"><img width="1536" height="1024" src="img/story/s4a.jpg" alt="Corvo and a mastiff on a station platform" loading="lazy"></figure>
         <div class="ch-copy">
           <span class="num">South</span>
           <h3>He doesn't buy tickets.</h3>
@@ -288,7 +289,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         </div>
       </li>
       <li class="chapter">
-        <figure class="panel"><img src="img/story/s7a.jpg" alt="Corvo at the gates of a villa in a storm" loading="lazy"></figure>
+        <figure class="panel"><img width="1536" height="1024" src="img/story/s7a.jpg" alt="Corvo at the gates of a villa in a storm" loading="lazy"></figure>
         <div class="ch-copy">
           <span class="num">Sicily</span>
           <h3>Where it started.</h3>
@@ -323,7 +324,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <p>When they're on their knees begging, you decide. The .38, or the door. Lucia is watching.</p>
         <div class="stamps"><span class="stamp k">KILLED</span><span class="stamp s">SPARED</span></div>
       </div>
-      <div class="clip" style="align-self:center"><img src="img/mercy.jpg" alt="Tonino Lupara begs on his knees at the gambling den's gate, Corvo's hand at his collar: finish him, or spare him" loading="lazy" style="display:block;width:100%;height:auto"></div>
+      <div class="clip" style="align-self:center"><img width="960" height="540" src="img/mercy.jpg" alt="Tonino Lupara begs on his knees at the gambling den's gate, Corvo's hand at his collar: finish him, or spare him" loading="lazy" style="display:block;width:100%;height:auto"></div>
     </div>
     
   </div>
@@ -348,12 +349,12 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   <div class="wrap">
     <div class="road-head">
       <span class="label">The expansion · sold separately</span>
-      <img class="q-title" src="img/quattro/title.png" alt="I QUATTRO" loading="lazy">
+      <img width="760" height="260" class="q-title" src="img/quattro/title.png" alt="I QUATTRO" loading="lazy">
       <h2>Before the coat, there was a boy. After it, there were four names.</h2>
     </div>
     <ol class="chapters">
       <li class="chapter">
-        <figure class="panel"><img src="img/quattro/y1.jpg" alt="Young Corvo on the Naples seafront in 1963" loading="lazy"></figure>
+        <figure class="panel"><img width="1536" height="1024" src="img/quattro/y1.jpg" alt="Young Corvo on the Naples seafront in 1963" loading="lazy"></figure>
         <div class="ch-copy">
           <span class="num">Naples · 1963</span>
           <h3>Il Ragazzo.</h3>
@@ -361,7 +362,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         </div>
       </li>
       <li class="chapter">
-        <figure class="panel"><img src="img/quattro/y2c.jpg" alt="Young Corvo and his friends in 1963" loading="lazy"></figure>
+        <figure class="panel"><img width="1536" height="1024" src="img/quattro/y2c.jpg" alt="Young Corvo and his friends in 1963" loading="lazy"></figure>
         <div class="ch-copy">
           <span class="num">The choices</span>
           <h3>What you do in 1963 waits for you in 1971.</h3>
@@ -369,7 +370,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         </div>
       </li>
       <li class="chapter">
-        <figure class="panel"><img src="img/quattro/board.jpg" alt="The hunt board: three photographs pinned to a corkboard" loading="lazy"></figure>
+        <figure class="panel"><img width="1536" height="864" src="img/quattro/board.jpg" alt="The hunt board: three photographs pinned to a corkboard" loading="lazy"></figure>
         <div class="ch-copy">
           <span class="num">1971 · the hunt</span>
           <h3>Four men took her. He has their names now.</h3>
@@ -378,12 +379,12 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       </li>
     </ol>
     <div class="triptych q-cities">
-      <figure class="panel"><img src="img/quattro/m1.jpg" alt="Marseille's old port at night" loading="lazy"><figcaption>Marseille. The docks, and a boat chase out to sea.</figcaption></figure>
-      <figure class="panel"><img src="img/quattro/k1.jpg" alt="A Swiss private bank in the snow" loading="lazy"><figcaption>Zürich. A bank in the snow, and a cable car up the mountain.</figcaption></figure>
-      <figure class="panel"><img src="img/quattro/mc1.jpg" alt="The Monte Carlo casino at night" loading="lazy"><figcaption>Monte Carlo. A casino, a coin, and a man who cheats.</figcaption></figure>
+      <figure class="panel"><img width="1536" height="1024" src="img/quattro/m1.jpg" alt="Marseille's old port at night" loading="lazy"><figcaption>Marseille. The docks, and a boat chase out to sea.</figcaption></figure>
+      <figure class="panel"><img width="1536" height="1024" src="img/quattro/k1.jpg" alt="A Swiss private bank in the snow" loading="lazy"><figcaption>Zürich. A bank in the snow, and a cable car up the mountain.</figcaption></figure>
+      <figure class="panel"><img width="1536" height="1024" src="img/quattro/mc1.jpg" alt="The Monte Carlo casino at night" loading="lazy"><figcaption>Monte Carlo. A casino, a coin, and a man who cheats.</figcaption></figure>
     </div>
     <div class="chapter q-last">
-      <figure class="panel"><img src="img/quattro/ny1.jpg" alt="Corvo and Bruno at the feast of San Gennaro in New York" loading="lazy"></figure>
+      <figure class="panel"><img width="1536" height="1024" src="img/quattro/ny1.jpg" alt="Corvo and Bruno at the feast of San Gennaro in New York" loading="lazy"></figure>
       <div class="ch-copy">
         <span class="num">New York</span>
         <h3>And the last of the four.</h3>
@@ -397,7 +398,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 <section class="buy" id="buy">
   <div class="art"></div>
   <div class="wrap inner">
-    <img class="box" src="img/cover.jpg" alt="CORVO box art" loading="lazy">
+    <img width="900" height="1350" class="box" src="img/cover.jpg" alt="CORVO box art" loading="lazy">
     <div class="copy">
       <h2>Bring her home.</h2>
       <p class="lede">A beat 'em up about a father, a city and a debt the mob means to collect.</p>
